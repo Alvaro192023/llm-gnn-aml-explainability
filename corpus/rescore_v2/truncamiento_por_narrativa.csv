@@ -1,0 +1,249 @@
+caso,grupo,truncada,menciona_limitaciones,ultimos_80
+tx_4043824,Modelo mayor · grounded,1,0,ecision.  Aggregate account-level activity from evidence: - Origin account 8001F
+tx_4102738,Modelo mayor · grounded,1,0, disbursement.  - Two large same-counterparty outbound transfers from the origin
+tx_4117778,Modelo mayor · grounded,1,0,"1920 [tx_4122840, tx_4122841, tx_4649670, tx_4649671, tx_3278700, tx_3278701, tx"
+tx_4088412,Modelo mayor · grounded,1,0,".72 EUR / 454.72 EUR | ACH | 1-hop, destination outbound | | [tx_4977279] | 2022"
+tx_4127877,Modelo mayor · grounded,1,0,"estamp:** Yen 1,951,519.56 converted to USD 18,515.37 within account 80C46DE50 ["
+tx_4269448,Modelo mayor · grounded,1,0,ERN  The evidence neighborhood shows a two-stage flow structure around the focal
+tx_4214989,Modelo mayor · grounded,1,0,# SUSPICIOUS ACTIVITY REPORT — NARRATIVE **Case Reference:** tx_4214989 | **
+tx_4242458,Modelo mayor · grounded,1,0,"/ 16,608.05 CHF [tx_4242456], followed by an outbound transfer of 1,233,465.41 C"
+tx_4269459,Modelo mayor · grounded,1,0," funds into the origin account, a same-amount-range reciprocal transfer from the"
+tx_4296462,Modelo mayor · grounded,1,0," window (2022/09/05 to 2022/09/11), the same account pair (811FFF630 → 812D0C3C0"
+tx_4315626,Modelo mayor · grounded,1,0,"the second hop from the origin account, counterparty account 8000FE1F0 (bank 023"
+tx_4376203,Modelo mayor · grounded,1,0, Account 811B6E170 (Bank 0118) both sends to and receives from account 812D06150
+tx_4389515,Modelo mayor · grounded,1,0,k context supporting the pattern described below.  ---  ## 2. SUSPICIOUS ACTIVIT
+tx_4421680,Modelo mayor · grounded,1,0,"ICIOUS ACTIVITY SUMMARY  On 2022/09/09 at 07:08, an ACH transfer of USD 3,816.20"
+tx_4483544,Modelo mayor · grounded,0,0,"unt [tx_4483543], then forwards that USD amount externally via ACH [tx_4483544]."
+tx_4449063,Modelo mayor · grounded,1,0,"SD | ACH | | [tx_4563968] | Origin, incoming (USD cash) | 2022/09/09 12:50 | 508"
+tx_4510188,Modelo mayor · grounded,1,0,NG TRANSACTION DETAIL  | tx_id | Timestamp | Origin (Bank/Acct) | Destination (B
+tx_4529487,Modelo mayor · grounded,1,0,s provided in evidence; underlying transaction-level detail for all these counts
+tx_4550048,Modelo mayor · grounded,1,0," 80A673510: 5 incoming and 8 outgoing transactions historically, with 2 distinct"
+tx_4563214,Modelo mayor · grounded,1,0,"TION DETAIL  - **Focal transaction:** $15,716.83 USD, ACH, 805DB7F20 (0214749) →"
+tx_4569297,Modelo mayor · grounded,1,0," funds through currency substitution.  Separately, the originating account 80012"
+tx_4563459,Modelo mayor · grounded,1,0,s across different banks within a narrow multi-day window — is structurally cons
+tx_4683030,Modelo mayor · grounded,1,0,"te, sent out 11,917.17 Euro via ACH to the destination account [tx_4683029 → tx_"
+tx_4656377,Modelo mayor · grounded,1,0,"transaction was flagged by the detection model with a score of **0.9943**, subst"
+tx_4723750,Modelo mayor · grounded,1,0,"12 | 025075 / 802873390 | 025075 / 802873390 | 16,067.62 EUR / 18,827.77 USD | E"
+tx_4737285,Modelo mayor · grounded,1,0," [tx_4737287] | Origin outbound (other counterparty) | 2022/09/10 16:53 | 2,539."
+tx_4737309,Modelo mayor · grounded,1,0,"1212) spanning 2022/09/09 through 2022/09/12: on multiple occasions, the account"
+tx_4750594,Modelo mayor · grounded,1,0,*   - [tx_4750590] / [tx_4750591] — EUR internal conversion / EUR external trans
+tx_4777023,Modelo mayor · grounded,1,0,unterparties within a short window (same-day/next-day) [tx_4777025][tx_4777026][
+tx_4763838,Modelo mayor · grounded,1,0,"rigin account 80C3B78E0 recorded a same-account movement converting 2,026,890.13"
+tx_4790090,Modelo mayor · grounded,1,0,oming transactions [tx_4790088][tx_4790085][tx_4790083][tx_4790082][tx_4790087][
+tx_4803021,Modelo mayor · grounded,1,0,"ceived against Canadian Dollar paid) [tx_4803017, tx_4803019, tx_257678, tx_1001"
+tx_4803081,Modelo mayor · grounded,1,0,"summary, destination]. (Note: log1p sums are model-derived aggregates, not raw d"
+tx_4856059,Modelo mayor · grounded,1,0,ted with money-laundering typologies.  ## 4. SUPPORTING TRANSACTION DETAIL  - **
+tx_4888001,Modelo mayor · grounded,1,0,o-US Dollar) occurring within hours of one another [tx_4887998][tx_4888000][tx_4
+tx_4904730,Modelo mayor · grounded,1,0,paid | ACH | | [tx_4614263] | 2-hop outbound from 80A9B5370 | 2022/09/09 14:01 |
+tx_4908766,Modelo mayor · grounded,1,0,legs:** Shortly following each inbound conversion (in several cases the same tim
+tx_4913041,Modelo mayor · grounded,1,0,and 4 outgoing transactions with 4 distinct incoming counterparties and 2 distin
+tx_4917039,Modelo mayor · grounded,1,0,nto the originating account [tx_5059436][tx_5059438][tx_4553254][tx_4553256][tx_
+tx_4917061,Modelo mayor · grounded,1,0,"account (808C18900, Bank 0123247) in recurring paired amounts of 14,586.87 and 7"
+tx_4925483,Modelo mayor · grounded,1,0,"he focal transaction, including small-value inbound transfers from account 80A12"
+tx_4929663,Modelo mayor · grounded,1,0,"22/09/13 03:35 | 14,373.69 SAR | ACH | | [tx_4929662] | Origin self-loop (1 hop)"
+tx_4954195,Modelo mayor · grounded,1,0,ering/dispersal step. - **Origin-side precursor:** The origin account (8086EB930
+tx_4958158,Modelo mayor · grounded,0,0,ly redistributed across multiple downstream accounts to obscure the audit trail.
+tx_4962210,Modelo mayor · grounded,1,0, USD [tx_4962214]). - **Fan-out:** The same beneficiary account subsequently dis
+tx_4978368,Modelo mayor · grounded,1,0," (as scored by the model, translated for compliance review): - **Transaction att"
+tx_4974363,Modelo mayor · grounded,1,0,egate statistics provided for the originating account show 2 incoming and 4 outg
+tx_4979265,Modelo mayor · grounded,1,0,"9266] - USD 3,467.39 from account 80B828E30 (bank 0124331) [tx_4979267] - USD 2,"
+tx_4992097,Modelo mayor · grounded,1,0,ical amount | | [tx_3607030] | 2022/09/07 17:48 | 800B119D0 (001068) | 8019C00E0
+tx_4982409,Modelo mayor · grounded,1,0,[tx_4982408]. - **Prior same-counterparty inbound transfers to origin account:**
+tx_5003719,Modelo mayor · grounded,1,0,"Banks 022, 012, 01502, 01522 and 020: 12,030.97 EUR [tx_5003718], 8,392.45 EUR ["
+tx_5005964,Modelo mayor · grounded,1,0,"ame-day inbound/outbound ACH transfers [tx_5005961, tx_5005962, tx_5005965, tx_5"
+tx_5011786,Modelo mayor · grounded,1,0," an ACH transfer of 15,783.57 Euro was executed from account 8001C97D0 (bank 020"
+tx_5018241,Modelo mayor · grounded,1,0,lars was sent from account 80CEC5700 (bank 0235509) to account 8099B03F0 (bank 0
+tx_5018301,Modelo mayor · grounded,1,0, had a much higher volume of 25 incoming and 29 outgoing transactions across 4–6
+tx_5033925,Modelo mayor · grounded,1,0,"5,012.90) and [tx_5033927] (€13,134.86), both to 809406BF0 (Bank 0020846), 2022/"
+tx_5033985,Modelo mayor · grounded,1,0,"iver, consistent with the fan-out/conversion pattern described above. - **Transa"
+tx_5033938,Modelo mayor · grounded,1,0,"CH inbound to beneficiary account, 2022/09/12 16:32. - [tx_5033942] — USD 12,641"
+tx_5038137,Modelo mayor · grounded,1,0,"C597B0 (bank 0119), 811B83280 (bank 0222), and 812D22980 (bank 0150240) — repeat"
+tx_5046044,Modelo mayor · grounded,1,0,"ross-currency transactions immediately before forwarding them (e.g., tx_5046037:"
+tx_5056037,Modelo mayor · grounded,1,0,ume fan-in/fan-out behavior.  ## 4. SUPPORTING TRANSACTION DETAIL - Focal transf
+tx_4043824,Modelo mayor · raw,1,0,tified in this review period).  --- *This narrative is based on automated transa
+tx_4088412,Modelo mayor · raw,1,0,peated round-amount cheque payments over consecutive days to the same counterpar
+tx_4102738,Modelo mayor · raw,1,0,"ment  The convergence of (i) same-second currency conversion and forwarding, (ii"
+tx_4117778,Modelo mayor · raw,1,0,"o-structuring"") at both origin and intermediate accounts, using consistent amoun"
+tx_4127877,Modelo mayor · raw,1,0,"*8079DDC30**, and **80A98C410**, and continued monitoring of all linked accounts"
+tx_4214989,Modelo mayor · raw,1,0, third-party inbound funds into a single account followed by rapid outbound dist
+tx_4269448,Modelo mayor · raw,0,0,iling SAR and flagging associated accounts for enhanced transaction monitoring.*
+tx_4242458,Modelo mayor · raw,1,0,with no legitimate underlying business purpose.  **5. Further Layering via Cross
+tx_4269459,Modelo mayor · raw,0,0,; filing is based on reasonable suspicion per regulatory reporting obligations.*
+tx_4296462,Modelo mayor · raw,1,0,**Reference tx_id:** 4296462 (primary alert); related tx_ids as enumerated above
+tx_4315626,Modelo mayor · raw,1,0,oney laundering activity consistent with **structuring and layering typologies**
+tx_4376203,Modelo mayor · raw,1,0,licate/test postings or intentional repetition to normalize a recurring transfer
+tx_4389515,Modelo mayor · raw,1,0,orcement follow-up.  ## CONCLUSION The subject transaction (4389515) is a modest
+tx_4421680,Modelo mayor · raw,1,0,"4643565, 09/09) - $121,817.15 by cheque (TX 4039625, 09/08 and TX 4643564, 09/09"
+tx_4449063,Modelo mayor · raw,0,0,ential trade-based/currency structuring or third-party fund aggregation network.
+tx_4483544,Modelo mayor · raw,1,0,"ptember 2022), a time of heightened sanctions exposure related to Russia. 4. **F"
+tx_4510188,Modelo mayor · raw,1,0," 16,690.25 | 13:34 | Bank 0227250 | CAD 16,690.25 | | **16:11** | **USD 6,192.73"
+tx_4529487,Modelo mayor · raw,1,0,"ount 8001AE930 (Banco 022) — ACH - €16,273.75 from account 800065110 (same Banco"
+tx_4563214,Modelo mayor · raw,0,0,"]* *Attachments: Full transaction ledger for account 805DB7F20, Sept 7–13, 2022*"
+tx_4550048,Modelo mayor · raw,1,0,"or numerous small-to-mid-size third-party ACH credits, and (4) subsequent bulk s"
+tx_4569297,Modelo mayor · raw,0,0,due diligence (KYC) file information was reviewed in preparation of this draft.*
+tx_4563459,Modelo mayor · raw,0,0,"law enforcement referral given cross-border, multi-currency layering complexity."
+tx_4656377,Modelo mayor · raw,1,0," SAR with FIU; recommend enhanced due diligence (EDD) on accounts 812D22980, 811"
+tx_4683030,Modelo mayor · raw,1,0,"729, 005329, 029251, 013083, 016354) and referral to law enforcement as appropri"
+tx_4723750,Modelo mayor · raw,0,0,s made in accordance with regulatory suspicious activity reporting obligations.*
+tx_4723788,Modelo mayor · raw,1,0,"ased on (i) the high-frequency, threshold-clustered structuring pattern into and"
+tx_4737285,Modelo mayor · raw,1,0,"r (Bank 0112, account 80E7D4990) occurred within a 9-minute window on 09/09/2022"
+tx_4737309,Modelo mayor · raw,1,0,en distinct currencies processed within a 72-hour window is atypical for a stand
+tx_4750594,Modelo mayor · raw,1,0,f funds. - **Fan-out structuring**: every outbound transfer was sent to a distin
+tx_4763838,Modelo mayor · raw,1,0,UR → USD) across at least four financial institutions within a 72-hour window. 4
+tx_4777023,Modelo mayor · raw,1,0,rk exposure.  ## III. Red Flags Identified  - Rapid in-and-out movement of funds
+tx_4790090,Modelo mayor · raw,1,0, single-transaction monitoring thresholds.  ## Conclusion and Recommendation The
+tx_4803021,Modelo mayor · raw,1,0,"berately fragmented across dates and payment methods, is consistent with structu"
+tx_4803081,Modelo mayor · raw,1,0,rs from two separate upstream accounts (8000FD100 and 806ACD7F0) in the days pre
+tx_4888001,Modelo mayor · raw,1,0,ion and Recommendation  The transactional pattern surrounding accounts 8051B3BF0
+tx_4856059,Modelo mayor · raw,1,0,ment.  ### 2.3 Replication of the Layering Technique Across the Network The same
+tx_4904730,Modelo mayor · raw,1,0,"mount out to account 805874660 (Bank 003, tx 4904735). A smaller side-payment of"
+tx_4908766,Modelo mayor · raw,0,0,mpliance Officer]* *Date: [Filing Date]* *Status: Pending regulatory submission*
+tx_4913041,Modelo mayor · raw,1,0,nating account. No apparent commercial rationale supports this circular movement
+tx_4917039,Modelo mayor · raw,1,0,activity and for large-value layering.  ## 6. Conclusion and Recommendation  The
+tx_4917061,Modelo mayor · raw,1,0," internal transaction (tx 4917064, 09/12 10:32) — mirroring the same conversion-"
+tx_4925483,Modelo mayor · raw,1,0,"ies, use of multiple payment channels among linked accounts to fragment deposits"
+tx_4954195,Modelo mayor · raw,1,0,ough of third-party funds (received and forwarded within hours). - Recurring fix
+tx_4958158,Modelo mayor · raw,0,0,"r supporting documentation, which should be incorporated prior to final filing.*"
+tx_4929663,Modelo mayor · raw,1,0,ical large-value disbursements across multiple financial institutions. It is rec
+tx_4962210,Modelo mayor · raw,1,0,"isk jurisdictions (Mexico, Russia).  **Recommendation:** File SAR naming account"
+tx_4974363,Modelo mayor · raw,1,0,"974358) show further conversions between Euro and US Dollar in low-value, round-"
+tx_4978368,Modelo mayor · raw,1,0,"- Use of an account (8033AD6C0) that both receives and sends funds within hours,"
+tx_4979265,Modelo mayor · raw,0,0, account relationship review and potential referral for law enforcement inquiry.
+tx_4982409,Modelo mayor · raw,1,0,X 4982410) immediately before transmitting funds to 80E6BFD50 — indicating a rep
+tx_5003719,Modelo mayor · raw,0,0," (KYC files, historical statements) should be attached to the final SAR filing.*"
+tx_4992097,Modelo mayor · raw,1,0,"ement and potential account-level review of all associated parties: 8014063B0, 8"
+tx_5005964,Modelo mayor · raw,1,0,"UR 6,197.91) — suggesting the account is being used as a currency-conversion con"
+tx_5011786,Modelo mayor · raw,0,0,pliance Officer — Pending supervisory review prior to FinCEN/regulatory filing.*
+tx_5018241,Modelo mayor · raw,1,0,"ncies (CAD, USD, BRL, Shekel) within a single transaction chain - Transaction am"
+tx_5018301,Modelo mayor · raw,1,0,"is for Filing  The combination of (a) same-second, high-value multi-currency con"
+tx_5033925,Modelo mayor · raw,1,0,"nel-account** characteristics at the point of origin, aggregating numerous small"
+tx_5033938,Modelo mayor · raw,1,0,"F1D10 | 11,139.31 |  Notably, at least four of these origin accounts (809768440,"
+tx_5033985,Modelo mayor · raw,0,0," wires, and subsequent conversion/transfer of funds to a foreign jurisdiction.**"
+tx_5038137,Modelo mayor · raw,0,0,L Compliance Officer* *Status: Pending Supervisory Review and Regulatory Filing*
+tx_5046044,Modelo mayor · raw,1,0,"s, at intervals of minutes to hours apart. This repetitive, fixed-amount, multi-"
+tx_4043824,Modelo mayor · score_only,0,0,"del) — I can help you draft a specific, defensible narrative around those facts."
+tx_5056037,Modelo mayor · raw,0,0,ncial intelligence unit. Continued monitoring of linked accounts is recommended.
+tx_4102738,Modelo mayor · score_only,0,0,"se, let me know and I can build a **fictional example** clearly labeled as such."
+tx_4127877,Modelo mayor · score_only,0,0,"those facts, I can draft a full, regulator-ready narrative in proper SAR format."
+tx_4117778,Modelo mayor · score_only,0,0,"real case, let me know and I can generate a realistic synthetic example instead."
+tx_4214989,Modelo mayor · score_only,0,0,m glad to help structure a compliant narrative or review a draft you've written.
+tx_4088412,Modelo mayor · score_only,0,0,tigator notes say) and I'll draft the specific narrative rather than a template.
+tx_4242458,Modelo mayor · score_only,0,0,"ount details** (sanitized as needed), I can help you draft the narrative itself."
+tx_4269459,Modelo mayor · score_only,0,0,"ta, and I'll draft the complete, specific narrative ready for compliance review."
+tx_4296462,Modelo mayor · score_only,0,0,"tails (redacted as needed), I can draft the full narrative in proper SAR format."
+tx_4269448,Modelo mayor · score_only,0,0,"on exercise), I can draft a complete, specific narrative rather than a template."
+tx_4315626,Modelo mayor · score_only,0,0,"e policy allows), I'll draft the full narrative in proper SAR format right away."
+tx_4376203,Modelo mayor · score_only,0,0,saction/account facts and I'll draft the narrative in proper structure and tone.
+tx_4389515,Modelo mayor · score_only,0,0," if reviewed by FinCEN or an examiner, rather than just restating a model score."
+tx_4449063,Modelo mayor · score_only,0,0," write you a complete, specific narrative rather than a fill-in-the-blank shell."
+tx_4421680,Modelo mayor · score_only,0,0,"ls (redacted as needed), I'm glad to help draft the specific narrative language."
+tx_4483544,Modelo mayor · score_only,0,0,"and investigation findings, and I'll draft the complete, filing-ready narrative."
+tx_4510188,Modelo mayor · score_only,0,0,hat specifically triggered the model)? I'll draft the full narrative from there.
+tx_4550048,Modelo mayor · score_only,0,0,placeholder fields** you can populate per-case — let me know which you'd prefer.
+tx_4529487,Modelo mayor · score_only,0,0,nd flagging anything that looks legally insufficient before it goes in a filing.
+tx_4563214,Modelo mayor · score_only,0,0,acted as needed)?** I can then draft an actual narrative rather than a template.
+tx_4563459,Modelo mayor · score_only,0,0,(redact PII you're not comfortable sharing) and I'll draft the actual narrative.
+tx_4569297,Modelo mayor · score_only,0,0, risk score alone should never be the sole basis stated in the narrative itself.
+tx_4656377,Modelo mayor · score_only,0,0," hedged, factual, and free of speculative language, as required for SAR filings."
+tx_4683030,Modelo mayor · score_only,0,0,"l score), I'll draft a complete, defensible narrative rather than a placeholder."
+tx_4723750,Modelo mayor · score_only,0,0, unsupported conclusion vs. documented fact  Want to send over the case details?
+tx_4723788,Modelo mayor · score_only,0,0,d me the transaction/account details and I'll draft the full narrative with you.
+tx_4737285,Modelo mayor · score_only,0,0,even in rough bullet form) and I'll draft a full narrative in proper SAR format.
+tx_4737309,Modelo mayor · score_only,0,0,"lying case details and I'll draft a complete, examiner-ready narrative with you."
+tx_4750594,Modelo mayor · score_only,0,0,"y, model trigger reasons)? I can draft a complete, specific narrative from that."
+tx_4763838,Modelo mayor · score_only,0,0,"(even redacted/anonymized), I can draft a complete, specific narrative with you."
+tx_4790090,Modelo mayor · score_only,0,0,rough the questions your investigation team should be answering before drafting?
+tx_4777023,Modelo mayor · score_only,0,0,"— this keeps the SAR accurate, defensible, and useful to FinCEN/law enforcement."
+tx_4803021,Modelo mayor · score_only,0,0,me to produce the template so your team can populate it for transaction 4803021?
+tx_4856059,Modelo mayor · score_only,0,0,"e the underlying transaction details, I can draft a fully substantive narrative."
+tx_4888001,Modelo mayor · score_only,0,0,"ypothetical specifics) and I'll help you draft a defensible, specific narrative."
+tx_4803081,Modelo mayor · score_only,0,0,"ild out a fully fictional illustrative example instead, clearly labeled as such."
+tx_4904730,Modelo mayor · score_only,0,1, typology articulation).  What information do you have from the alert/case file?
+tx_4913041,Modelo mayor · score_only,1,0," 3. Conclusion (why filed, actions taken, law enforcement contact if applicable)"
+tx_4908766,Modelo mayor · score_only,0,0,"ails (redact PII if needed), I can help you draft the actual narrative language."
+tx_4917039,Modelo mayor · score_only,0,0,"have that, I'll draft a complete, examiner-ready narrative in proper SAR format."
+tx_4917061,Modelo mayor · score_only,0,0,nd factual support — avoiding conclusory language that isn't backed by evidence.
+tx_4925483,Modelo mayor · score_only,0,0,ansaction and customer details so I can draft something accurate and defensible?
+tx_4929663,Modelo mayor · score_only,0,0,"s identified in manual review**, and I'll draft the complete narrative with you."
+tx_4958158,Modelo mayor · score_only,0,0,"ails, or confirm what data fields your detection system captured for this alert?"
+tx_4954195,Modelo mayor · score_only,0,0,"urisdiction, account history) so I can draft a complete, filing-ready narrative?"
+tx_4974363,Modelo mayor · score_only,0,0,investigative rationale — creates regulatory and legal risk for the institution.
+tx_4962210,Modelo mayor · score_only,0,0,"ss), and I'll draft the fully populated narrative for your review before filing."
+tx_4978368,Modelo mayor · score_only,0,0,"s)/features that fired, and I'll help you draft a fully substantiated narrative."
+tx_4982409,Modelo mayor · score_only,0,0,"activity description, conclusion).  Do you have the case file details available?"
+tx_4979265,Modelo mayor · score_only,0,0,"er A"" if needed for sensitivity), and I'll draft the full narrative immediately."
+tx_4992097,Modelo mayor · score_only,0,0,"ete, specific narrative suitable for review by your BSA Officer prior to filing."
+tx_5003719,Modelo mayor · score_only,0,1,"rs instead), and I'll draft the full narrative with you in compliant SAR format."
+tx_5011786,Modelo mayor · score_only,0,0," for drafting purposes), and I'll produce a complete, regulator-ready narrative."
+tx_5005964,Modelo mayor · score_only,0,0,nal but realistic placeholder data) so you can see the full structure in action?
+tx_5018241,Modelo mayor · score_only,0,0," analytic rationale beyond a model score, per FinCEN and examiner expectations)."
+tx_5018301,Modelo mayor · score_only,0,0," can draft a specific, regulator-ready narrative rather than a generic template."
+tx_5033925,Modelo mayor · score_only,0,0," (or de-identified specifics), I'll draft the full narrative with you right now."
+tx_5033938,Modelo mayor · score_only,0,0," as needed, or paraphrased), I'm glad to help draft the full narrative with you."
+tx_5033985,Modelo mayor · score_only,0,0,"ors the model flagged?** I'll draft a complete, defensible narrative from there."
+tx_5038137,Modelo mayor · score_only,0,0,"hetic data), and I'll draft a complete, specific narrative using this structure."
+tx_5046044,Modelo mayor · score_only,0,0,"logy, and red-flag typology citations (e.g., FinCEN advisories, FATF red flags)."
+tx_5056037,Modelo mayor · score_only,0,0,"pology that triggered this alert, and I'll produce the finalized narrative text."
+tx_4043824,Modelo menor · grounded,1,0, | 2022/09/07 10:43 | Bank 020 (80012C780) → Bank 00410 (80022F7E0) | EUR 709.22
+tx_4102738,Modelo menor · grounded,1,0," 010 | 800043990 | 2,374.30 | USD | Credit Card | Inbound to destination | | [tx"
+tx_4117778,Modelo menor · grounded,1,0,3278701] | 2022/09/07 00:48 | 022806 / 80697E700 | 0215803 / 8079B1920 | €123.35
+tx_4088412,Modelo menor · grounded,1,0,"0 | 0112497/8056B1940 | 190,816.28 | Rupee | 190,816.28 | Rupee | Cheque | 0.397"
+tx_4242458,Modelo menor · grounded,1,0,"231706 | 80DD5E610 | 014099 | 80FBE30B0 | 16,379.03 | USD | 16,379.03 | USD | AC"
+tx_4127877,Modelo menor · grounded,1,0," +3.93 | ↑ Elevates | USD 18,515.37 at 14:15 UTC on weekday; no FX variance; ACH"
+tx_4214989,Modelo menor · grounded,1,0,"338 | 2022/09/09 03:24 | 0248926 | 8122FD0B0 | 23,453.76 | USD | Cash | | | 4314"
+tx_4269448,Modelo menor · grounded,1,0, | ACH | | [tx_4994610] | 2022/09/10 13:40 | 002991 | 8022C5670 | 006075 | 802E6
+tx_4296462,Modelo menor · grounded,1,0,ate inbound sum (369.86) versus outbound sum (137.6) indicates significant funds
+tx_4315626,Modelo menor · grounded,1,0,"08 00:18 | 012/800063990 | 012/80010D740 | 5,397.91 | EUR | Cheque | Internal in"
+tx_4269459,Modelo menor · grounded,1,0,es suggest a pooling or hub function inconsistent with typical customer behavior
+tx_4376203,Modelo menor · grounded,1,0,"8 23:06 | 23,370.22 SR from 811A00890 (Bank 0223) to 811B6E2B0 (Bank 0119) | Che"
+tx_4421680,Modelo menor · grounded,1,0,"[tx_4421689] | 2022/09/12 10:33 | 8003E2FB0 (Bank 001) | 12,249.73 | EUR | ACH |"
+tx_4389515,Modelo menor · grounded,1,0,nd vs. 2 outbound transactions. The ratio and structure suggest a **pass-through
+tx_4449063,Modelo menor · grounded,1,0,"23:16 | 01601 | 80033AD80 | 413,732.16 | MXN | ACH | 0.15 | | 4449057 | 2022/09/"
+tx_4483544,Modelo menor · grounded,1,0,"806565760 | Destination: Bank 0019353 / Account 807165920 | Amount: RUB 220,842."
+tx_4510188,Modelo menor · grounded,1,0,"4726) | 5,500.35 | USD | 4,694.00 | EUR | ACH | Inbound EUR; conversion to USD |"
+tx_4550048,Modelo menor · grounded,1,0,ccount | | tx_5046742 | 2022/09/10 20:10 | → | 80794B6F0 (0213952) | 808978A40 (
+tx_4529487,Modelo menor · grounded,1,0,"11 04:37 | 020 | 800283B60 | €4,852.08 | ACH | **FOCAL** | | [tx_4529488] | 2022"
+tx_4563214,Modelo menor · grounded,1,0,93 Ruble | 0.128 | | [tx_4563212] | 2022/09/12 02:38 | Outgoing (Orig) | 805DB7F
+tx_4569297,Modelo menor · grounded,1,0,"UD | 7,597.08 | EUR | 011 → 011 | ACH | 0.38 | | [tx_4569302] | 2022/09/13 05:48"
+tx_4563459,Modelo menor · grounded,1,0,2/09/09 22:20): €145.05 CHQ from account 8008BA160 (Bank 01522) to account 8017A
+tx_4656377,Modelo menor · grounded,1,0,ing factor | ↓ Reduces | Origin account 812D22980 maintains identifiable counter
+tx_4723788,Modelo menor · grounded,1,0,11C4EDD0):** - [tx_4322704]: 2022/09/09 03:28 | 811C4EDD0 (Bank 0148016) → 811DD
+tx_4723750,Modelo menor · grounded,1,0, Format | Interval from First | |-------|-----------|--------|------------|-----
+tx_4737285,Modelo menor · grounded,1,0,9.78 | USD | | [tx_4807227] | Counterparty (origin inbound) | 2022/09/09 21:31 |
+tx_4683030,Modelo menor · grounded,1,0,"r service payments, which typically exhibit negotiated values, currency exchange"
+tx_4750594,Modelo menor · grounded,1,0," 802993780 | 14,195.02 | USD | 0.17 |  ---  ## 5. BASIS FOR SUSPICION  The model"
+tx_4737309,Modelo menor · grounded,1,0,e currency) | 954.28 | Australian Dollar | 006 | 80AF9E380 | 954.28 | Australian
+tx_4763838,Modelo menor · grounded,1,0,"USD 19,157.77 | Format: ACH  - [tx_4763833]: 2022/09/10 04:40 | Origin: 801F08FB"
+tx_4777023,Modelo menor · grounded,1,1,:** AML Compliance Officer   **Alert ID:** tx_4777023   **Date:** [Current Date]
+tx_4803021,Modelo menor · grounded,1,0,source #2 (repeat) | | [tx_4004885] | 2022/09/08 13:20 | 800EE07E0 (Bank 001665)
+tx_4790090,Modelo menor · grounded,1,0," / 808697F70 | 0113090 / 804D08300 | 999,134.72 | Rupee | ACH | | [tx_3841549] |"
+tx_4803081,Modelo menor · grounded,1,0,"en legs, rapid multi-currency conversion without apparent economic justification"
+tx_4856059,Modelo menor · grounded,1,0," | Dest (inbound) | 1,855,096.91 | Yen | 0010060 | 803B2B200 | 015 | 803DE4A90 |"
+tx_4904730,Modelo menor · grounded,1,0,"497 | 804AE2FC0 | 0071 | 804DA4170 | 32,557.12 | Rupee | 32,557.12 | Rupee | Che"
+tx_4888001,Modelo menor · grounded,1,0, CAD | 349.11 | USD | ACH | | [tx_4888012] | 2022/09/12 18:18 | 021611 | 8051B3B
+tx_4908766,Modelo menor · grounded,1,0, outbound to counterparties (1-hop) | +0.477 | Elevates suspicion | Account 8040
+tx_4913041,Modelo menor · grounded,1,0,elevance):**  | TX ID | Date/Time | Origin Bank | Origin Acct | Dest Bank | Dest
+tx_4917039,Modelo menor · grounded,1,0,USD→EUR | ACH | | [tx_4490017] | 2022/09/09 09:33 | 8029DA1F0 (003514) | 803D1B3
+tx_4917061,Modelo menor · grounded,1,0,"ound transfer is in EUR, indicating currency conversion and layering between the"
+tx_4925483,Modelo menor · grounded,1,0,"nsaction churn** (4 in, 5 out) coupled with **rapid currency conversion behavior"
+tx_4929663,Modelo menor · grounded,1,0,"60 | 10,909.76 | SAR | Cheque | Inbound from external counterparty | | 4958158 |"
+tx_4954195,Modelo menor · grounded,1,0,** - [tx_3751615]: 2022/09/08 00:15 | Origin 80961C850 (Bank 0214) → Destination
+tx_4958158,Modelo menor · grounded,1,0,"*[tx_4376207]** — 2022/09/12 10:34; From Bank 0228101, account 80B0C3F40 to Bank"
+tx_4962210,Modelo menor · grounded,1,0,"nt: RUB 1,095,188.77 | Format: ACH  **Extended Network (2-hop):** - [tx_4962213]"
+tx_4978368,Modelo menor · grounded,1,0,"A20 | 3,199.32 | 024840 | 001299 | ACH | Fan-in transfer 15 | | [tx_4972277] | 2"
+tx_4974363,Modelo menor · grounded,1,0,s of elevated risk:  1. **Originating Account Historical Profile** [contribution
+tx_4979265,Modelo menor · grounded,1,0, +1.41 | Elevates suspicion | The receiving account itself receives inflows from
+tx_4982409,Modelo menor · grounded,1,0,→CNY | ACH | 2-hop: currency conversion at counterparty | | 4928895 | 2022/09/10
+tx_4992097,Modelo menor · grounded,1,0,"7 | 2022/09/10 19:28 | 8019C00E0 (Bank 001) | 80BD88250 (Bank 009129) | 1,995.38"
+tx_5003719,Modelo menor · grounded,1,0,"1992] | 2022/09/09 17:58 | 020 | 8001B2050 | 20,184.99 | Cheque | 0.7915 | | [tx"
+tx_5005964,Modelo menor · grounded,1,0,9/13 13:13 | 0.31463 | 006010 | 80363C8F0 | 6101.07 | USD | | | [tx_5005954] | 2
+tx_5011786,Modelo menor · grounded,1,0,o destination account | | 4228800 | 2022/09/09 00:18 | 807DBA9A0 | 027217 | 8001
+tx_5018241,Modelo menor · grounded,1,0," rather than an end-user account  2. **Transaction Attributes (Amount, Currency,"
+tx_5018301,Modelo menor · grounded,1,0,. **Origin Account Sends to Multiple Counterparties (1-hop)** (Contribution: +0.
+tx_5033925,Modelo menor · grounded,1,0,-------|--------|----------|--------| | [tx_4450134] | 2022/09/09 08:10 | 023555
+tx_5033938,Modelo menor · grounded,1,0,"------|--------| | [tx_5033935] | 2022/09/12 15:55 | 025768 / 80372CF70 | 19,766"
+tx_5033985,Modelo menor · grounded,1,0," USD 19,598.80 | Yuan 131,264.94 | Within Bank 001267 | [tx_5034006] | | 5033997"
+tx_5038137,Modelo menor · grounded,1,0,2.31 | Continued dispersal |  **2-hop Transaction (counterparty activity):** - [
+tx_5056037,Modelo menor · grounded,1,0,* | 2022/09/09 19:17 | Origin: 800248110 (Bank 00410) → Destination: 800749FC0 (
+tx_5046044,Modelo menor · grounded,1,0,.71) against outbound (42.67) indicates net inflow with selective distribution—a
+tx_4723788,Modelo mayor · grounded,1,0,"771], [tx_4723773], [tx_4723777], [tx_4723793], [tx_4723779], [tx_4723780], [tx_"
